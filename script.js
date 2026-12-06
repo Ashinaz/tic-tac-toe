@@ -14,7 +14,12 @@ const gameboard = (() => {
     }
   }
 
-  return{putToken}
+  function getBoard(){
+    return board
+  }
+
+  return{putToken, getBoard}
 })()
 
 console.log(gameboard.putToken("X", 0, 0))
+console.log(gameboard.getBoard())
