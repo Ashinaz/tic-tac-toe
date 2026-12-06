@@ -10,7 +10,7 @@ const gameboard = (() => {
       board[row][column] = token
       return board
     }else {
-      return `Your token ${token} has already the opposite token inside row ${row} column ${column}`
+      return `There is already a current token inside row ${row} column ${column}`
     }
   }
 
@@ -21,5 +21,6 @@ const gameboard = (() => {
   return{putToken, getBoard}
 })()
 
+console.log(gameboard.putToken("X", 0, 0))
 console.log(gameboard.putToken("X", 0, 0))
 console.log(gameboard.getBoard())
