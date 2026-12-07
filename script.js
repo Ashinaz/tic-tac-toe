@@ -10,7 +10,7 @@ const gameboard = (() => {
       board[row][column] = token
       return board
     }else {
-      return `There is already a current token inside row ${row} column ${column}`
+      return `There is already a current token inside row: ${row} ; column: ${column}`
     }
   }
 
