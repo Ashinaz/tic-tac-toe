@@ -34,7 +34,7 @@ const gameboard = (() => {
         return true
       }else{
         tokenCount = 0
-        if (i === 2) {
+        if (i === board.length - 1) {
           return false
         }
       }
