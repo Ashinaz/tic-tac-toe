@@ -1,8 +1,8 @@
 const gameboard = (() => {
   let board = [
-    ["X", "", ""],
-    ["X", "", ""],
-    ["X", "", ""]
+    ["", "X", "X"],
+    ["", "X", "X"],
+    ["X", "X", "X"]
   ]
 
   function putToken(token, row, column){
@@ -42,10 +42,21 @@ const gameboard = (() => {
     }
   }
 
-  function checkColumn(){
-    for (let i = 0; i < board.length; i++){
-      for(let j = 0; i < board[i].length; j++){
-        
+  function checkColumn(token){
+    let tokenCount = 0
+    for (let column = 0; column < board.length; column++){
+      for (let row = 0; row < board.length; row++){
+        if(board[row][column] === token){
+          tokenCount++
+        }
+      }
+      if (tokenCount === 3){
+        return true
+      } else {
+        tokenCount = 0
+        if (column === board.length -1){
+          return false
+        }
       }
     }
   }
@@ -53,8 +64,6 @@ const gameboard = (() => {
   return{putToken, getBoard, checkRow, checkColumn}
 })()
 
-console.log(gameboard.putToken("X", 0, 0))
-console.log(gameboard.putToken("X", 0, 0))
 console.log(gameboard.getBoard())
 console.log(gameboard.checkRow("X"))
 console.log(gameboard.checkColumn("X"))
