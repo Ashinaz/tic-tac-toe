@@ -67,7 +67,7 @@ const gameboard = (() => {
       if (board[i][i] === token){
         tokenCount++
       }
-      }
+    }
     if (tokenCount === 3){
       return true
     } else {
@@ -77,6 +77,26 @@ const gameboard = (() => {
       }
     }
   }
+
+  function checkAntiDiag(token){
+    let tokenCount = 0
+    let j = 0
+    for (i = board.length - 1 ; i >= 0; i--){
+      if (board[i][j] === token){
+        tokenCount++
+      }
+      j++
+    }
+    if (tokenCount === 3){
+      return true
+    } else {
+      tokenCount = 0
+      if (i === - 1){
+        return false
+      }
+    }
+  }
+
   return{putToken, getBoard, checkRow, checkColumn, checkDiag, checkAntiDiag}
 })()
 
