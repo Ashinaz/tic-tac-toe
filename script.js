@@ -27,7 +27,7 @@ const gameboard = (() => {
       for(let j = 0; j < board[i].length; j++){
         if(board[i][j] === token) {
           tokenCount++
-        }else {}
+        }
       }
 
       if (tokenCount === 3){
