@@ -87,13 +87,17 @@ const gameboard = (() => {
       }
       j++
     }
+    return checkTokenCount(tokenCount, i, -1)
+  }
+
+  function checkTokenCount(tokenCount, loopCount, maxCount){
     if (tokenCount === 3){
       return true
     } else {
-      tokenCount = 0
-      if (i === - 1){
+      if (loopCount === maxCount){
         return false
       }
+      tokenCount = 0
     }
   }
 
