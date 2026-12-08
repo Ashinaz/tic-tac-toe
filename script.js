@@ -23,9 +23,9 @@ const gameboard = (() => {
 
   function checkRow(token){
     let tokenCount = 0
-    for(let i = 0; i < board.length; i++){
-      for(let j = 0; j < board[i].length; j++){
-        if(board[i][j] === token) {
+    for(let column = 0; column < board.length; column++){
+      for(let row = 0; row < board[column].length; row++){
+        if(board[column][row] === token) {
           tokenCount++
         }
       }
@@ -33,7 +33,7 @@ const gameboard = (() => {
       if (tokenCount === 3){
         return true
       }else{
-        if (i === board.length - 1) {
+        if (column === board.length - 1) {
           return false
         }
         tokenCount = 0
