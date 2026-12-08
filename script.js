@@ -19,6 +19,13 @@ const gameboard = (() => {
   }
 
   function checkWinner(token){
+    console.log(`
+      Row: ${checkRow(token)} ; 
+      Column: ${checkColumn(token)} ; 
+      Diagonal: ${checkDiag(token)} ; 
+      Anti-diagonal: ${checkAntiDiag(token)}
+      `)
+    return checkRow(token) || checkColumn(token) || checkDiag(token) || checkAntiDiag(token) 
   }
 
   function checkRow(token){
@@ -93,11 +100,8 @@ const gameboard = (() => {
     }
   }
 
-  return{putToken, getBoard, checkRow, checkColumn, checkDiag, checkAntiDiag}
+  return{putToken, getBoard, checkWinner}
 })()
 
 console.log(gameboard.getBoard())
-console.log(gameboard.checkRow("X"))
-console.log(gameboard.checkColumn("X"))
-console.log(gameboard.checkDiag("X"))
-console.log(gameboard.checkAntiDiag("X"))
+console.log(gameboard.checkWinner("X"))
