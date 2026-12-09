@@ -167,8 +167,7 @@ const gameboard = (() => {
     }
   }
 
-  return{putToken, getBoard, checkWinner}
-})()
+	})()
 
-console.log(gameboard.getBoard())
-console.log(gameboard.checkWinner("X"))
+  return{playGame, createPlayer}
+})()
