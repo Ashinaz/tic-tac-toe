@@ -33,13 +33,52 @@ const gameboard = (() => {
 		return {won, resetWin, getName, getToken, getWin}
 	}
 
+	function playGame(player, playerTwo, row, column){
+		let turn = 0
+		const maxTurn = 9
+
+		function playTurn(){
+			if (turn < maxTurn) {
+				putToken(player.getToken(), row, column)
+				if (check(player.getToken())) {
+					console.log(`Player: ${player.getName()} won.`)
+					player.won()
+					resetBoard()
+					playerTwo.resetWin()
+					if (player.getWin() > 2) {
+						console.log(`Player: ${player.getName()} is in a winstreak of ${player.getWin()}.`)
+					}
+				}
+
+				if (turn === maxTurn){
+					console.log(`Game over! Draw!`)
+					resetBoard()
+					player.resetWin()
+					playerTwo.resetWin()
+				}
+			}
+		}
+
   function putToken(token, row, column){
     if(board[row][column] === ""){
       board[row][column] = token
-      return board
+				turn++
     }else {
-      return `There is already a current token inside row: ${row} ; column: ${column}`
-    }
+				console.log(`There is already a current token inside row: ${row} ;column: ${column}`)
+				return `There is already a current token inside row: ${row} ;column: ${column}`
+			}
+		}
+
+		function resetBoard(){
+			turn = 0
+			board = [
+				["", "", ""],
+				["", "", ""],
+				["", "", ""]
+			]
+		}
+
+		playTurn()
   }
 
   function getBoard(){
