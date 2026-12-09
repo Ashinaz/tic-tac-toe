@@ -1,9 +1,37 @@
 const gameboard = (() => {
   let board = [
-    ["X", "", "X"],
-    ["", "X", ""],
-    ["X", "", "X"]
+    ["", "", ""],
+    ["", "", ""],
+    ["", "", ""]
   ]
+
+	function createPlayer(name, token){
+		let win = 0
+		name = name.toUpperCase()
+		token = token.toUpperCase()
+
+		function won(){
+			win++
+		}
+
+		function resetWin(){
+			win = 0
+		}
+
+		function getName(){
+			return name
+		}
+
+		function getToken(){
+			return token
+		}
+
+		function getWin(){
+			return win
+		}
+
+		return {won, resetWin, getName, getToken, getWin}
+	}
 
   function putToken(token, row, column){
     if(board[row][column] === ""){
