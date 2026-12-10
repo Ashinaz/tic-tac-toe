@@ -71,3 +71,16 @@ body{
   margin: 10px;
   background-color: var(--green)
 }
+
+dialog{
+  width: 50vw;
+  border: 1px white solid;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+dialog > form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
