@@ -84,3 +84,7 @@ dialog > form{
   flex-direction: column;
   justify-content: center;
 }
+
+dialog > form > div{
+  margin: 10px 0 10px 0;
+}
