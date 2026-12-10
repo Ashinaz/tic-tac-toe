@@ -49,3 +49,10 @@ h1, h2, h3, h4, h5, h6 {
   --blue: #6495ED;
 }
 
+body{
+  background-color: var(--gray);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
