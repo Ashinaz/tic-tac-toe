@@ -182,6 +182,14 @@ const displayController = (() => {
 			dialog.close()
 		})
 	}
+
+	const boxes = document.querySelectorAll(".input-box")
+	for (box of boxes) {
+		box.addEventListener("click", () => {
+
+		})
+	}
+
 	return{openDialog}
 })()
 
