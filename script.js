@@ -176,4 +176,10 @@ const gameboard = (() => {
 const displayController = (() => {
 	const dialog = document.querySelector("dialog")
 	const submitButton = document.querySelector("dialog > form > button")
+	function openDialog() {
+		dialog.showModal()
+		submitButton.addEventListener("click", () =>{
+			dialog.close()
+		})
+	}
 })()
