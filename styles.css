@@ -73,7 +73,6 @@ body{
 }
 
 dialog{
-  width: 50vw;
   border: 1px white solid;
   border-radius: 10px;
   padding: 20px;
@@ -86,7 +85,7 @@ dialog > form{
 }
 
 dialog > form > div{
-  margin: 10px 0 10px 0;
+  margin: 10px 10px 10px 0;
 }
 
 div > input[type="text"]{
