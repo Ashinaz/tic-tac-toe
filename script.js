@@ -182,4 +182,7 @@ const displayController = (() => {
 			dialog.close()
 		})
 	}
+	return{openDialog}
 })()
+
+displayController.openDialog()
