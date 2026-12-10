@@ -88,3 +88,9 @@ dialog > form{
 dialog > form > div{
   margin: 10px 0 10px 0;
 }
+
+div > input[type="text"]{
+  outline: none;
+  border: 2px solid var(--gray);
+  border-radius: 5px;
+}
