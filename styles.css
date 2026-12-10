@@ -106,3 +106,10 @@ div > input[type="text"]:user-invalid{
 div > input[type="text"]:focus{
   border: 2px solid var(--blue);
 }
+
+dialog > form > button, button{
+  padding: 3px 20px 3px 20px;
+  border-radius: 5px;
+  border: 1px solid var(--gray);
+  margin: 10px;
+}
