@@ -204,6 +204,18 @@ const displayController = (() => {
 		}
 
 	for (box of boxes) {
+			box.addEventListener("click", (e) => {
+				if (xTurn) {
+					displayToken(e.target, player1)
+					gameboard.playGame(player1, player2, e.target.row, e.target.column)
+					console.log(gameboard.getBoard())
+				} else {
+					displayToken(e.target, player2)
+					gameboard.playGame(player2, player1, e.target.row, e.target.column)
+					console.log(gameboard.getBoard())
+				}
+			})
+		}
 
 	function displayToken(e, player){
 		if (e.textContent) {
