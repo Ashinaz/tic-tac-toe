@@ -176,8 +176,8 @@ const gameboard = (() => {
 const displayController = (() => {
 	const dialog = document.querySelector("dialog")
 	const submitButton = document.querySelector("dialog > form > button")
-	const player1 = document.querySelector("form > div > input[name='player1']")
-	const player2 = document.querySelector("form > div > input[name='player2']")
+	let player1;
+	let player2;
 	function openDialog() {
 		dialog.showModal()
 		submitButton.addEventListener("click", () =>{
