@@ -179,7 +179,7 @@ const gameboard = (() => {
 
 	})()
 
-  return{playGame, createPlayer}
+  return{playGame, createPlayer, getBoard, resetBoard}
 })()
 
 const displayController = (() => {
