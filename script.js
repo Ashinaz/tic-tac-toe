@@ -180,6 +180,9 @@ const displayController = (() => {
 	let player2;
 	function openDialog() {
 		dialog.showModal()
+		closeDialog()
+	}
+
 	function closeDialog(){
 		submitButton.addEventListener("click", (e) =>{
 			e.preventDefault()
