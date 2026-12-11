@@ -204,12 +204,9 @@ const displayController = (() => {
 		}
 
 	for (box of boxes) {
-		box.addEventListener("click", () => {
-
-		})
+	function displayMessage(message){
+		text.textContent = message
 	}
-
-	return{openDialog}
 })()
 
 displayController.openDialog()
