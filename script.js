@@ -78,6 +78,7 @@ const gameboard = (() => {
   }
 
 	function resetBoard(){
+		displayController.resetBox()
 		turn = 0
 		board = [
 			["", "", ""],
