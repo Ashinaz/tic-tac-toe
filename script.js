@@ -205,6 +205,15 @@ const displayController = (() => {
 
 	for (box of boxes) {
 
+	function displayToken(e, player){
+		if (e.textContent) {
+			displayMessage("Current token exists in this box. Retry.")
+		} else {
+			e.textContent = player.getToken()
+			xTurn = !xTurn
+		}
+	}
+
 	function resetBox(){
 		for (box of boxes) {
 			box.textContent = ""
