@@ -174,6 +174,7 @@ const displayController = (() => {
 	const dialog = document.querySelector("dialog")
 	const submitButton = document.querySelector("dialog > form > button")
 	const boxes = document.querySelectorAll(".input-box")
+	const text = document.querySelector(".outcome-text")
 	let player1;
 	let player2;
 	function openDialog() {
