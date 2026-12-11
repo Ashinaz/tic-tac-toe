@@ -204,6 +204,13 @@ const displayController = (() => {
 		}
 
 	for (box of boxes) {
+
+	function resetBox(){
+		for (box of boxes) {
+			box.textContent = ""
+		}
+	}
+
 	function displayMessage(message){
 		text.textContent = message
 	}
