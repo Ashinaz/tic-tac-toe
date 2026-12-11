@@ -195,7 +195,16 @@ const displayController = (() => {
 		})
 	}
 
-	const boxes = document.querySelectorAll(".input-box")
+	(function setBox() {
+		let boxCount = 0
+		for (let row = 0; row < gameboard.getBoard().length; row++){
+			for (let column = 0; column < gameboard.getBoard().length; column++){
+				boxes[boxCount].column = column
+				boxes[boxCount].row = row
+				boxCount++
+			}
+		}
+
 	for (box of boxes) {
 		box.addEventListener("click", () => {
 
