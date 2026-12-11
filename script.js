@@ -180,8 +180,14 @@ const displayController = (() => {
 	let player2;
 	function openDialog() {
 		dialog.showModal()
-		submitButton.addEventListener("click", () =>{
+	function closeDialog(){
+		submitButton.addEventListener("click", (e) =>{
+			e.preventDefault()
 			dialog.close()
+			player1 = document.querySelector("form > div > input[name='player1']").value
+			player2 = document.querySelector("form > div > input[name='player2']").value
+			player1 = gameboard.createPlayer(player1, "X")
+			player2 = gameboard.createPlayer(player2, "O")
 		})
 	}
 
