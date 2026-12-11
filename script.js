@@ -4,6 +4,7 @@ const gameboard = (() => {
     ["", "", ""],
     ["", "", ""]
   ]
+	let turn = 0
   
 	function createPlayer(name, token){
 		let win = 0
@@ -34,7 +35,6 @@ const gameboard = (() => {
 	}
 	
 	function playGame(player, playerTwo, row, column){
-		let turn = 0
 		const maxTurn = 9
 
 		function playTurn(){
