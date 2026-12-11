@@ -85,7 +85,7 @@ const gameboard = (() => {
 			["", "", ""],
 			["", "", ""]
 		]
-  }
+	}
 
 	const check = (() => {
 
@@ -210,7 +210,7 @@ const displayController = (() => {
 			}
 		}
 
-	for (box of boxes) {
+		for (box of boxes) {
 			box.addEventListener("click", (e) => {
 				if (xTurn) {
 					displayToken(e.target, player1)
@@ -223,6 +223,19 @@ const displayController = (() => {
 				}
 			})
 		}
+		resetGame()
+	})()
+
+	function resetGame(){
+		resetBtn.addEventListener("click", () => {
+			resetBox()
+			gameboard.resetBoard()
+			displayMessage("Game reset!")
+			player1.resetWin()
+			player2.resetWin()
+			xTurn = false
+		})
+	}
 
 	function displayToken(e, player){
 		if (e.textContent) {
