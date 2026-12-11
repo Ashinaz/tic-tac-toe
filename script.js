@@ -85,6 +85,15 @@ const gameboard = (() => {
     return board
   }
 
+	function resetBoard(){
+		turn = 0
+		board = [
+			["", "", ""],
+			["", "", ""],
+			["", "", ""]
+		]
+  }
+
 	const check = (() => {
 
 		return function checkWinner(token){
