@@ -256,7 +256,11 @@ const displayController = (() => {
 		text.textContent = message
 	}
 
-	return{openDialog, resetBox, displayMessage}
+	function resetXTurn(){
+		xTurn = false
+	}
+
+	return{openDialog, resetBox, displayMessage, resetXTurn}
 })()
 
 displayController.openDialog()
