@@ -176,6 +176,7 @@ const gameboard = (() => {
 const displayController = (() => {
 	const dialog = document.querySelector("dialog")
 	const submitButton = document.querySelector("dialog > form > button")
+	const boxes = document.querySelectorAll(".input-box")
 	let player1;
 	let player2;
 	function openDialog() {
