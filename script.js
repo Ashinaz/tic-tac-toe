@@ -214,6 +214,8 @@ const displayController = (() => {
 	function displayMessage(message){
 		text.textContent = message
 	}
+
+	return{openDialog, resetBox, displayMessage}
 })()
 
 displayController.openDialog()
