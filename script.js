@@ -250,17 +250,14 @@ const displayController = (() => {
 		for (box of boxes) {
 			box.textContent = ""
 		}
+		xTurn = false
 	}
 
 	function displayMessage(message){
 		text.textContent = message
 	}
 
-	function resetXTurn(){
-		xTurn = false
-	}
-
-	return{openDialog, resetBox, displayMessage, resetXTurn}
+	return{openDialog, resetBox, displayMessage}
 })()
 
 displayController.openDialog()
