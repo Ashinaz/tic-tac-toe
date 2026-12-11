@@ -43,10 +43,16 @@ const gameboard = (() => {
 				if (check(player.getToken())) {
 					console.log(`Player: ${player.getName()} won.`)
 					player.won()
-					resetBoard()
-					playerTwo.resetWin()
 					if (player.getWin() > 2) {
+						displayController.displayMessage(`Player: ${player.getName()} is in a winstreak of ${player.getWin()}.`)
 						console.log(`Player: ${player.getName()} is in a winstreak of ${player.getWin()}.`)
+						resetBoard()
+					} else {
+						displayController.displayMessage(`Player: ${player.getName()} won.`)
+						console.log(`Player: ${player.getName()} won.`)
+						console.log(player.getWin())
+						resetBoard()
+						playerTwo.resetWin()
 					}
 				}
 
