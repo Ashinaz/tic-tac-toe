@@ -63,21 +63,8 @@ const gameboard = (() => {
 			if(board[row][column] === ""){
 				board[row][column] = token
 				turn++
-			}else {
-				console.log(`There is already a current token inside row: ${row} ;column: ${column}`)
-				return `There is already a current token inside row: ${row} ;column: ${column}`
 			}
 		}
-
-		function resetBoard(){
-			turn = 0
-			board = [
-				["", "", ""],
-				["", "", ""],
-				["", "", ""]
-			]
-		}
-
 		playTurn()
 	}
 
