@@ -174,6 +174,7 @@ const gameboard = (() => {
 })()
 
 const displayController = (() => {
+	let xTurn = false
 	const dialog = document.querySelector("dialog")
 	const submitButton = document.querySelector("dialog > form > button")
 	const boxes = document.querySelectorAll(".input-box")
