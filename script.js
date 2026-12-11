@@ -41,7 +41,6 @@ const gameboard = (() => {
 			if (turn < maxTurn) {
 				putToken(player.getToken(), row, column)
 				if (check(player.getToken())) {
-					console.log(`Player: ${player.getName()} won.`)
 					player.won()
 					if (player.getWin() > 2) {
 						displayController.displayMessage(`Player: ${player.getName()} is in a winstreak of ${player.getWin()}.`)
@@ -57,7 +56,7 @@ const gameboard = (() => {
 				}
 
 				if (turn === maxTurn){
-					console.log(`Game over! Draw!`)
+					displayController.displayMessage(`Game over! Draw!`)
 					resetBoard()
 					player.resetWin()
 					playerTwo.resetWin()
