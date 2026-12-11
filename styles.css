@@ -69,7 +69,13 @@ body{
 
 .input-box{
   margin: 10px;
-  background-color: var(--green)
+  background-color: var(--green);
+  color: white;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-weight: 600;
+  font-size: 2rem;
 }
 
 dialog{
